@@ -1,0 +1,1 @@
+{"uuid":"82c8fff3-5ee8-42d5-bf2d-50d4409dceb4","name":"base.BaseTest.afterMethod","children":["3791bcd0-496b-41e5-ad05-1f6936b0f9cb"],"description":"","befores":[],"afters":[{"name":"afterMethod","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1774683347512,"stop":1774683347513}],"start":1774683347512,"stop":1774683347513}
